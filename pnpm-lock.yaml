@@ -280,8 +280,8 @@ importers:
         specifier: workspace:*
         version: file:packages/transport-http
       hono:
-        specifier: ^4.13.5
-        version: 4.13.5
+        specifier: ^4.13.16
+        version: 4.13.16
     devDependencies:
       '@guild/vps':
         specifier: workspace:*
@@ -318,10 +318,10 @@ importers:
         version: file:packages/transport-http
       '@hono/node-server':
         specifier: ^2.1.1
-        version: 2.1.1(hono@4.13.5)
+        version: 2.1.1(hono@4.13.16)
       hono:
-        specifier: ^4.13.5
-        version: 4.13.5
+        specifier: ^4.13.16
+        version: 4.13.16
       ws:
         specifier: 8.21.3
         version: 8.21.3
@@ -351,8 +351,8 @@ importers:
         specifier: workspace:*
         version: file:packages/transport-http
       hono:
-        specifier: ^4.13.5
-        version: 4.13.5
+        specifier: ^4.13.16
+        version: 4.13.16
 
   packages/kernel:
     dependencies:
@@ -399,8 +399,8 @@ importers:
         specifier: workspace:*
         version: file:apps/shared
       hono:
-        specifier: ^4.13.5
-        version: 4.13.5
+        specifier: ^4.13.16
+        version: 4.13.16
       zod:
         specifier: ^4.5.4
         version: 4.5.4
@@ -2610,8 +2610,8 @@ packages:
     resolution: {integrity: sha512-Xwwo44whKBVCYoliBQwaPvtd/2tYFkRQtXDWj1nackaV2JPXx3L0+Jvd8/qCJ2p+ML0/XVkJ2q+Mr+UVdpJK5w==}
     engines: {node: '>=12.0.0'}
 
-  hono@4.13.5:
-    resolution: {integrity: sha512-O6+/eCYRkzzzy0rPWwKLiGBR1nFuUPZynnwjxN1MBA62NNqbT0wQEzQyK2gSO5yDIDB336sXQleAhOHrzlYyKw==}
+  hono@4.13.16:
+    resolution: {integrity: sha512-AOLOEhvrV+iH92xXCnFr/5+3KjPKcI3xP63XJtX5spAnkznPdHijlIsUTpi7/9EhWqrTCekw5c5zh1K+YsVw7A==}
     engines: {node: '>=16.9.0'}
 
   html-encoding-sniffer@6.0.0:
@@ -3958,7 +3958,7 @@ snapshots:
       '@guild/server': file:packages/server
       '@guild/shared': file:apps/shared
       '@guild/transport-http': file:packages/transport-http
-      hono: 4.13.5
+      hono: 4.13.16
     transitivePeerDependencies:
       - '@aws-sdk/client-rds-data'
       - '@cloudflare/workers-types'
@@ -4046,7 +4046,7 @@ snapshots:
       '@guild/kernel': file:packages/kernel
       '@guild/server': file:packages/server
       '@guild/shared': file:apps/shared
-      hono: 4.13.5
+      hono: 4.13.16
       zod: 4.5.4
 
   '@guild/vps@file:apps/vps(@cloudflare/workers-types@5.20260830.1)':
@@ -4057,8 +4057,8 @@ snapshots:
       '@guild/server': file:packages/server
       '@guild/shared': file:apps/shared
       '@guild/transport-http': file:packages/transport-http
-      '@hono/node-server': 2.1.1(hono@4.13.5)
-      hono: 4.13.5
+      '@hono/node-server': 2.1.1(hono@4.13.16)
+      hono: 4.13.16
       ws: 8.21.3
     transitivePeerDependencies:
       - '@aws-sdk/client-rds-data'
@@ -4093,9 +4093,9 @@ snapshots:
       - sqlite3
       - utf-8-validate
 
-  '@hono/node-server@2.1.1(hono@4.13.5)':
+  '@hono/node-server@2.1.1(hono@4.13.16)':
     dependencies:
-      hono: 4.13.5
+      hono: 4.13.16
 
   '@hookform/resolvers@5.9.1(@standard-schema/spec@1.1.0)(react-hook-form@7.87.0(react@19.2.8))(zod@4.5.4)':
     dependencies:
@@ -5494,7 +5494,7 @@ snapshots:
 
   highlight.js@11.11.1: {}
 
-  hono@4.13.5: {}
+  hono@4.13.16: {}
 
   html-encoding-sniffer@6.0.0:
     dependencies:

@@ -15,7 +15,7 @@
     "@guild/server": "workspace:*",
     "@guild/shared": "workspace:*",
     "@guild/transport-http": "workspace:*",
-    "hono": "^4.13.5"
+    "hono": "^4.13.16"
   },
   "devDependencies": {
     "@guild/vps": "workspace:*",
