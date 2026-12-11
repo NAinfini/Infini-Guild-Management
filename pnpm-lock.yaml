@@ -317,8 +317,8 @@ importers:
         specifier: workspace:*
         version: file:packages/transport-http
       '@hono/node-server':
-        specifier: ^2.1.1
-        version: 2.1.1(hono@4.13.5)
+        specifier: ^2.1.6
+        version: 2.1.6(hono@4.13.5)
       hono:
         specifier: ^4.13.5
         version: 4.13.5
@@ -876,11 +876,11 @@ packages:
   '@guild/vps@file:apps/vps':
     resolution: {directory: apps/vps, type: directory}
 
-  '@hono/node-server@2.1.1':
-    resolution: {integrity: sha512-ELuehkj5VCBdgEw9zs+ivkKwyzzUCSQuE96YmiPvn1ECBoZCczbFXJLeEGMTYjphP6gydh4pHMqEYPVMYUVgQg==}
+  '@hono/node-server@2.1.6':
+    resolution: {integrity: sha512-p/KH9MnfNcsm3sR6x4lNgm5j+QN4Et8srKredl9DZfXiyZ1UQ3aQ2YVpFLbqktYN5JI+DB+VZFKM2PqE5hLKjQ==}
     engines: {node: '>=20'}
     peerDependencies:
-      hono: ^4
+      hono: ^4 || ^5.0.0-0
 
   '@hookform/resolvers@5.9.1':
     resolution: {integrity: sha512-7b7vsbraJxKgjVSA1Nur9tLwj539WGJUBLA7QNvXnFoT2pM5Z7G+6rlukk4B2/QrTZy6huRtH6wKeESPKuIr6w==}
@@ -4057,7 +4057,7 @@ snapshots:
       '@guild/server': file:packages/server
       '@guild/shared': file:apps/shared
       '@guild/transport-http': file:packages/transport-http
-      '@hono/node-server': 2.1.1(hono@4.13.5)
+      '@hono/node-server': 2.1.6(hono@4.13.5)
       hono: 4.13.5
       ws: 8.21.3
     transitivePeerDependencies:
@@ -4093,7 +4093,7 @@ snapshots:
       - sqlite3
       - utf-8-validate
 
-  '@hono/node-server@2.1.1(hono@4.13.5)':
+  '@hono/node-server@2.1.6(hono@4.13.5)':
     dependencies:
       hono: 4.13.5
 
